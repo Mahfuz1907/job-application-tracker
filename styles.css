@@ -1,0 +1,253 @@
+* {
+  font-family: "Geist", sans-serif;
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 60px 245px;
+}
+
+/* tracker section */
+.tracker {
+  padding-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 20px;
+  border-bottom: 1px solid #e6e7e9;
+}
+
+.tracker h1 {
+  color: #002c5cff;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.tracker-cards {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.tracker-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  border-radius: 8px;
+  border: 1px solid #f1f2f4;
+  background-color: #ffffffff;
+  padding: 20px;
+  gap: 10px;
+}
+
+.tracker-card h2 {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.tracker-card h3 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.tracker-card-1 h3 {
+  color: #002c5c;
+}
+
+.tracker-card-2 h3 {
+  color: #10b981;
+}
+
+.tracker-card-3 h3 {
+  color: #ef4444;
+}
+/* tracker section */
+
+/* job section */
+.jobs {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.jobs-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+.jobs-title {
+  color: #002c5c;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.jobs h6 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #64748bff;
+}
+
+.jobs-tab-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  gap: 8px;
+}
+
+.jobs-tab-button {
+  border-radius: 4px;
+  padding: 8px 12px;
+  border: 1px solid #f1f2f4;
+  background: white;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 500;
+  width: 80px;
+  cursor: pointer;
+}
+
+.job-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: start;
+  width: 100%;
+}
+
+.job-card {
+  flex: 1;
+  width: 100%;
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid #f1f2f4;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 10px;
+}
+
+.job-title {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.job-title h3 {
+  color: #002c5cff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.job-title button {
+  background-color: white;
+  border: 1px solid #e6e7e9;
+  padding: 8px;
+  border-radius: 100%;
+  cursor: pointer;
+}
+
+.job-title h4 {
+  color: #64748bff;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.job-card p {
+  margin-bottom: 10px;
+}
+
+.job-para-1 {
+  color: #64748bff;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.job-para-2 {
+  color: #323b49ff;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.job-status {
+  padding: 8px 12px;
+  background-color: #eef4ffff;
+  border-radius: 4px;
+  color: #002c5cff;
+  font-size: 14px;
+  font-weight: 400;
+  border: 1px solid #eef4ffff;
+}
+
+.job-button {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  gap: 8px;
+}
+
+.job-button button {
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 400;
+  background-color: white;
+  cursor: pointer;
+}
+
+.job-button button:first-child {
+  color: #10b981ff;
+  border: 1px solid #10b981ff;
+}
+
+.job-button button:last-child {
+  color: #ef4444;
+  border: 1px solid #ef4444;
+}
+
+.job-cards-empty {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border-radius: 8px;
+  padding: 60px 40px;
+  background-color: white;
+  border: 1px solid #f1f2f4;
+  width: 100%;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.active {
+  background-color: #3b82f6ff;
+  color: white;
+}
+
+/* job section */

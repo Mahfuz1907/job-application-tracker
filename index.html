@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+      integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+    <title>Job Application Tracker</title>
+  </head>
+  <body>
+    <!-- tracker section -->
+    <section class="tracker">
+      <h1>Job Application Tracker</h1>
+      <div class="tracker-cards">
+        <div class="tracker-card tracker-card-1">
+          <h2>Total</h2>
+          <h3 id="job-display-all">8</h3>
+        </div>
+        <div class="tracker-card tracker-card-2">
+          <h2>Interview</h2>
+          <h3 id="job-display-int">0</h3>
+        </div>
+        <div class="tracker-card tracker-card-3">
+          <h2>Rejected</h2>
+          <h3 id="job-display-rej">0</h3>
+        </div>
+      </div>
+    </section>
+    <!-- tracker section -->
+
+    <!-- job section -->
+    <section class="jobs">
+      <div class="jobs-header">
+        <h2 class="jobs-title">Available Jobs</h2>
+        <h6 class="jobNumber" id="job-number-count">8 jobs</h6>
+      </div>
+
+      <div class="jobs-tab-buttons" id="jobs-tab-buttons">
+        <button
+          class="jobs-tab-button active"
+          id="job-tab-all"
+          data-target="job-cards-all"
+        >
+          All
+        </button>
+        <button
+          class="jobs-tab-button"
+          id="job-tab-int"
+          data-target="job-cards-int"
+        >
+          Interview
+        </button>
+        <button
+          class="jobs-tab-button"
+          id="job-tab-rej"
+          data-target="job-cards-rej"
+        >
+          Rejected
+        </button>
+      </div>
+      <div class="job-cards" id="job-cards-all">
+        <div class="job-card">
+          <div class="job-title">
+            <h3>Mobile First Corp</h3>
+            <button>
+              <i class="fa-regular fa-trash-can"></i>
+            </button>
+          </div>
+
+          <h4>React Native Developer</h4>
+          <p class="job-para-1">Remote . Full-time . $130,000-$175,000</p>
+          <button class="job-status">NOT APPLIED</button>
+          <p class="job-para-2">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+            Perspiciatis, asperiores.
+          </p>
+          <div class="job-button">
+            <button>INTERVIEW</button>
+            <button>REJECTED</button>
+          </div>
+        </div>
+        <div class="job-card">
+          <div class="job-title">
+            <h3>Mobile First Corp</h3>
+            <button>
+              <i class="fa-regular fa-trash-can"></i>
+            </button>
+          </div>
+
+          <h4>React Native Developer</h4>
+          <p class="job-para-1">Remote . Full-time . $130,000-$175,000</p>
+          <button class="job-status">NOT APPLIED</button>
+          <p class="job-para-2">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+            Perspiciatis, asperiores.
+          </p>
+          <div class="job-button">
+            <button>INTERVIEW</button>
+            <button>REJECTED</button>
+          </div>
+        </div>
+        <div class="job-card">
+          <div class="job-title">
+            <h3>Mobile First Corp</h3>
+            <button>
+              <i class="fa-regular fa-trash-can"></i>
+            </button>
+          </div>
+
+          <h4>React Native Developer</h4>
+          <p class="job-para-1">Remote . Full-time . $130,000-$175,000</p>
+          <button class="job-status">NOT APPLIED</button>
+          <p class="job-para-2">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+            Perspiciatis, asperiores.
+          </p>
+          <div class="job-button">
+            <button>INTERVIEW</button>
+            <button>REJECTED</button>
+          </div>
+        </div>
+        <div class="job-card">
+          <div class="job-title">
+            <h3>Mobile First Corp</h3>
+            <button>
+              <i class="fa-regular fa-trash-can"></i>
+            </button>
+          </div>
+
+          <h4>React Native Developer</h4>
+          <p class="job-para-1">Remote . Full-time . $130,000-$175,000</p>
+          <button class="job-status">NOT APPLIED</button>
+          <p class="job-para-2">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+            Perspiciatis, asperiores.
+          </p>
+          <div class="job-button">
+            <button>INTERVIEW</button>
+            <button>REJECTED</button>
+          </div>
+        </div>
+        <div class="job-card">
+          <div class="job-title">
+            <h3>Mobile First Corp</h3>
+            <button>
+              <i class="fa-regular fa-trash-can"></i>
+            </button>
+          </div>
+
+          <h4>React Native Developer</h4>
+          <p class="job-para-1">Remote . Full-time . $130,000-$175,000</p>
+          <button class="job-status">NOT APPLIED</button>
+          <p class="job-para-2">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+            Perspiciatis, asperiores.
+          </p>
+          <div class="job-button">
+            <button>INTERVIEW</button>
+            <button>REJECTED</button>
+          </div>
+        </div>
+      </div>
+      <div class="job-cards hidden" id="job-cards-int"></div>
+      <div class="job-cards hidden" id="job-cards-rej"></div>
+      <div class="job-cards-empty hidden" id="empty">
+        <img src="./jobs.png" alt="" />
+        <h2>No jobs available</h2>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing.</p>
+      </div>
+    </section>
+    <!-- job section -->
+  </body>
+</html>
